@@ -1,0 +1,42 @@
+[
+  {
+    "id": "defendr-001",
+    "title": "Defendr.gg",
+    "desc": "Managed dev team as Tech Lead/CTO, implemented scalable server architecture, CI/CD pipelines, and code quality reviews.",
+    "stack": ["NodeJS", "Next.js", "React", "Docker", "CI/CD"],
+    "mode": "both",
+    "fantasy_desc": "The Fortress of Defendr — I commanded the guild of coders, shaping code into fortified digital artifacts."
+  },
+  {
+    "id": "beefood-002",
+    "title": "BeeFood - Food Delivery Platform",
+    "desc": "Full project conception and solo development. Backend with NestJS, frontend React, GraphQL APIs, containerized with Docker.",
+    "stack": ["NestJS", "React", "GraphQL", "MongoDB", "Docker"],
+    "mode": "both",
+    "fantasy_desc": "The Hive of Culinary Conquests — I crafted the system that delivers nourishment across realms."
+  },
+  {
+    "id": "foodai-003",
+    "title": "Food Suggestion AI",
+    "desc": "AI-based personalized food recommendation system built with Python and TensorFlow.",
+    "stack": ["Python", "TensorFlow", "ML"],
+    "mode": "both",
+    "fantasy_desc": "The Oracle of Flavors — magical algorithms predict what sustenance each traveler seeks."
+  },
+  {
+    "id": "picclic-004",
+    "title": "PicClic - Web Scraping & Image Manipulation",
+    "desc": "Extracted images using web scraping, implemented React interfaces, MongoDB backend, Tailwind UI.",
+    "stack": ["Express.js", "React", "MongoDB", "GraphQL", "TailwindCSS"],
+    "mode": "both",
+    "fantasy_desc": "The Codex of Images — I summoned visuals from distant digital lands and transformed them into interactive artifacts."
+  },
+  {
+    "id": "upkrus-005",
+    "title": "Upkrus - E-Learning Enhancement",
+    "desc": "Refactored code and improved quality for REST APIs, NestJS backend, React/Angular frontends.",
+    "stack": ["NestJS", "Express.js", "React", "Angular", "GraphQL"],
+    "mode": "both",
+    "fantasy_desc": "The Academy of Codes — enhanced the learning realm, ensuring knowledge flows flawlessly."
+  }
+]

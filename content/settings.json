@@ -1,0 +1,35 @@
+{
+  "theme": "light",
+  "defaultMode": "classic",
+  "defaultTheme": "light",
+  "themes": {
+    "classic": {
+      "light": {
+        "background": "#ffffff",
+        "text": "#111111",
+        "accent": "#3b82f6"
+      },
+      "dark": {
+        "background": "#0f172a",
+        "text": "#e2e8f0",
+        "accent": "#3b82f6"
+      }
+    },
+    "fantasy": {
+      "light": {
+        "background_gradient": "linear-gradient(120deg, #6a0dad, #00bcd4)",
+        "accent": "#ffdf6b"
+      },
+      "dark": {
+        "background_gradient": "linear-gradient(160deg, #1a0f1a, #2d0808)",
+        "accent": "#a83232"
+      }
+    }
+  },
+  "socials": {
+    "github": "https://github.com/minazuki7",
+    "linkedin": "https://www.linkedin.com/in/nour-az/",
+    "twitter": ""
+  },
+  "contactEmail": "nourazouz7@gmail.com"
+}
